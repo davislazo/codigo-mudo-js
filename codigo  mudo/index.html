@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Prueba JS</title>
+</head>
+<body>
+  <h1>Resultados del código mudo</h1>
+
+  <div id="resultado"></div>
+
+  <script src="codigo.js"></script>
+  <script>
+    document.getElementById("resultado").innerHTML =
+      "SV: " + x(100, 10, "SV") + "<br>" +
+      "MX: " + x(100, 10, "MX");
+  </script>
+</body>
+</html>
